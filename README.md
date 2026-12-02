@@ -2,7 +2,7 @@ General Knowledge Quiz App
 
 An interactive multiple-choice quiz web application built with **HTML**, **CSS**, and **JavaScript**. Users answer questions one by one, receive immediate visual feedback on their choices, track progress with a dynamic progress bar, and view their final score with an option to replay.
 
-live demo:
+🔗 Live Demo:
 https://jodytamer.github.io/General-Knowledge-Quiz-App/
 
 Features
